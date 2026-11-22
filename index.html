@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lazy Worth</title><link rel="stylesheet" href="assets/style.css">
+<script>
+(function(){var s=["ko","en","ja","de","zh-Hant"],q=new URLSearchParams(location.search).get("lang"),L=(q?[q]:[]).concat(navigator.languages||[navigator.language||"en"]),p="en";
+for(var i=0;i<L.length;i++){var l=(L[i]||"").toLowerCase();if(s.indexOf(q)>-1&&l===q.toLowerCase()){p=q;break}if(l.indexOf("zh")===0){if(/hant|tw|hk|mo/.test(l)){p="zh-Hant";break}continue}var b=l.split("-")[0];if(["ko","en","ja","de"].indexOf(b)>-1){p=b;break}}
+location.replace(""+p+"/");})();
+</script></head>
+<body><div class="wrap"><main class="panel"><h1>Lazy Worth</h1><ul><li><a href="ko/">한국어</a></li><li><a href="en/">English</a></li><li><a href="ja/">日本語</a></li><li><a href="de/">Deutsch</a></li><li><a href="zh-Hant/">繁體中文</a></li></ul></main></div></body></html>

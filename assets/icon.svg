@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lazy Worth" viewBox="0 0 240 240" fill="none">
+<circle cx="120" cy="120" r="116" fill="#FBF7EA"/>
+<path d="M36 168h168" stroke="#D9D2BC" stroke-width="2" stroke-linecap="round"/>
+<path d="M52 150c-9 2-15 7-19 14 9 1 17-2 23-8z" fill="#B9D6A8"/>
+<rect x="68" y="150" width="24" height="18" rx="9" fill="#B9D6A8"/><rect x="138" y="150" width="24" height="18" rx="9" fill="#B9D6A8"/>
+<rect x="160" y="132" width="26" height="20" fill="#B9D6A8"/><ellipse cx="190" cy="138" rx="18" ry="15" fill="#B9D6A8"/>
+<path d="M48 154c0-40 28-66 66-66s66 26 66 66z" fill="#24674B"/>
+<path d="M80 110c9 12 13 26 13 42M148 110c-9 12-13 26-13 42" stroke="#3E8566" stroke-width="2" stroke-linecap="round"/>
+<path d="M104 150v-18a10 10 0 0 1 20 0v18z" fill="#FBF7EA"/><circle cx="119" cy="141" r="1.6" fill="#24674B"/>
+<circle cx="114" cy="108" r="6" fill="#FBF7EA"/>
+<rect x="42" y="148" width="144" height="12" rx="6" fill="#1B4F3A"/>
+<path d="M188 136c3 3 7 3 10 0" stroke="#14171A" stroke-width="2" stroke-linecap="round"/>
+<path d="M196 145c2 1.5 5 1.5 7 0" stroke="#14171A" stroke-width="2" stroke-linecap="round"/>
+</svg>
